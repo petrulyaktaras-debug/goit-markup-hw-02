@@ -1,4 +1,4 @@
-#features li {
+.features li {
   list-style: none;
 }
 
@@ -13,9 +13,9 @@
 }
 .feature-title {
   font-family: "Roboto", sans-serif;
-  font-weight: 700;
-  font-size: 53px;
-  line-height: 1.11111;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
   letter-spacing: 0.02em;
   color: #2e2f42;
   list-style: none;
@@ -23,7 +23,7 @@
 .feature-text {
   font-family: "Roboto", sans-serif;
   font-weight: 400;
-  font-size: 23px;
+  font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;

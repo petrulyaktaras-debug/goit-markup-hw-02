@@ -1,10 +1,10 @@
-#hero {
+.hero {
   background-color: #2e2f42;
 }
 .hero-title {
   font-family: "Roboto", sans-serif;
   font-weight: 700;
-  font-size: 82px;
+  font-size: 56px;
   line-height: 1.07143;
   letter-spacing: 0.02em;
   text-align: center;
@@ -14,12 +14,17 @@
   cursor: pointer;
   font-family: "Roboto", sans-serif;
   font-weight: 500;
-  font-size: 23px;
+  font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.04em;
   color: #fff;
   background-color: #4d5ae5;
 }
+.hero-button:focus {
+  background-color: #404bbf;
+  color: #fff;
+}
 .hero-button:hover {
-  color: #8e8f99;
+  background-color: #404bbf;
+  color: #fff;
 }
