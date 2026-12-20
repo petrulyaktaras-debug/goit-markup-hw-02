@@ -1,8 +1,8 @@
-.team li {
-  list-style: none;
+.team {
   background-color: #f4f4fd;
 }
-li {
+.team li {
+  list-style: none;
   background-color: #ffffff;
 }
 .our-team-title {
@@ -13,6 +13,7 @@ li {
   letter-spacing: 0.02em;
   color: #2e2f42;
   text-decoration: none;
+  text-align: center;
 }
 
 .team-title {
